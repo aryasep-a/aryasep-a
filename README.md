@@ -1,20 +1,10 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Arya Septian Anggara — AI/ML builder canvas" width="100%">
-</p>
+# Hi, I'm Arya 👋
 
-# Arya Septian Anggara
+AI/ML builder. I work on LLMs from the ground up — corpus/data pipelines, tokenizers, training tooling, and agent workflows — with a bias for reproducible, verifiable work.
 
-A quiet canvas with a few loaded panels: AI/ML builder, LLM data/tokenizer/training tooling, and agent workflows.
+Current focus: **Jekoor** (open-source corpus/tokenizer/training logic for Indonesian AI; the 50M model is logic-only, no weights/checkpoints) and **Kawi** (bilingual ID/EN 100M LLM project; experimental releases).
 
-## Canvas map
-
-| Now | Build | Scope |
-|---|---|---|
-| **Jekoor** | Corpus, tokenizers, and training logic for Indonesian AI. | Open-source pipeline + 50M model logic. |
-| **Kawi** | Bilingual Indonesian–English 100M LLM project. | Experimental base/instruct releases. |
-| **Tooling** | Agent skills/workflows and practical product builds. | Agent Playbook + portfolio. |
-
-## What I work on
+## What I do
 
 - **LLM & data infrastructure** — corpus pipelines, tokenizers, manifests, and training/plan tooling.
 - **Model logic** — architecture/config/plan/training logic for small LMs. Weights/checkpoints only when a real run produces them.
@@ -37,16 +27,7 @@ A quiet canvas with a few loaded panels: AI/ML builder, LLM data/tokenizer/train
 - Data, compute, holdout, and upload/authorization are explicit gates.
 - Open source and documented decisions where possible.
 
-<details>
-<summary>Live vs not (honest scope)</summary>
-
-- **Live:** code, configs, logic, tests, and public tooling/repos.
-- **Not live:** 50M weights/checkpoints; a real 5B/2B training run; any full 35B claim.
-- **Next gates:** verified data coverage for the target token budget, a holdout decision, and explicit compute/authorization/upload planning.
-
-</details>
-
-## Contact
+## Find me
 
 - Blog: https://aryaseptian.my.id
 - GitHub: [@aryasep-a](https://github.com/aryasep-a)
