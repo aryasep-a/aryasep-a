@@ -1,17 +1,48 @@
-# Hi, I'm Arya 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Arya Septian Anggara — AI/ML builder" width="100%">
+</p>
 
-AI/ML builder. I work on LLMs from the ground up — corpus/data pipelines, tokenizers, training tooling, and agent workflows — with a bias for reproducible, verifiable work.
+# Arya Septian Anggara
 
-Current focus: **Jekoor** (open-source corpus/tokenizer/training logic for Indonesian AI; the 50M model is logic-only, no weights/checkpoints) and **Kawi** (bilingual ID/EN 100M LLM project; experimental releases).
+**AI/ML builder · Indonesia**  
+I build LLMs from the ground up — corpus/data pipelines, tokenizers, training tooling, and agent workflows — with a bias for reproducible, verifiable work.
 
-## What I do
+## 🧭 About
 
-- **LLM & data infrastructure** — corpus pipelines, tokenizers, manifests, and training/plan tooling.
-- **Model logic** — architecture/config/plan/training logic for small LMs. Weights/checkpoints only when a real run produces them.
-- **Agent tooling** — reusable workflows/skills, automation, and documentation.
-- **Product/portfolio** — practical web and tooling builds.
+- I work on LLM data infrastructure: corpus pipelines, manifests, tokenizers, and training/plan tooling.
+- Current focus: **Jekoor** (open-source corpus/tokenizer/training logic for Indonesian AI; the 50M model is logic-only, no weights/checkpoints) and **Kawi** (bilingual ID/EN 100M LLM project; experimental releases).
+- Also: **Agent Playbook** (skill/workflow library) and a bilingual **Portfolio** site.
 
-## Selected work
+## 🧰 Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4478A1?style=flat)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+
+**AI/ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat&logo=transformers&logoColor=black)
+![Datasets](https://img.shields.io/badge/Datasets-FFD21E?style=flat)
+![Tokenizers](https://img.shields.io/badge/Tokenizers-FFD21E?style=flat)
+
+**Frontend / tools**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=black)
+![uv](https://img.shields.io/badge/uv-DEA584?style=flat)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat&logo=ruff&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+
+## 📁 Selected work
 
 | Project | What it is |
 |---|---|
@@ -21,13 +52,7 @@ Current focus: **Jekoor** (open-source corpus/tokenizer/training logic for Indon
 | [Agent Playbook](https://github.com/aryasep-a/agent-playbook) | Modular skill/workflow library for Hermes Agent. |
 | [Portfolio](https://github.com/aryasep-a/aryaseptian-portfolio) | Next.js/TypeScript portfolio: bilingual, static export. |
 
-## How I work
-
-- Reproducible artifacts and explicit provenance; no “trained/complete” claim without evidence.
-- Data, compute, holdout, and upload/authorization are explicit gates.
-- Open source and documented decisions where possible.
-
-## Find me
+## 📬 Find me
 
 - Blog: https://aryaseptian.my.id
 - GitHub: [@aryasep-a](https://github.com/aryasep-a)
