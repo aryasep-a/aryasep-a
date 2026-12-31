@@ -4,8 +4,7 @@
 
 # Arya Septian Anggara
 
-**AI/ML builder · Indonesia**  
-Arya Septian Anggara is an AI/ML engineer from Indonesia building
+Is an **AI/ML engineer from Indonesia** building
 small language models from scratch, including Kawi and Jekoor.
 
 ## 🧭 About
