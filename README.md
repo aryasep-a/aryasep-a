@@ -4,13 +4,13 @@
 
 # Arya Septian Anggara
 
-Is an **AI/ML engineer from Indonesia** building
-small language models from scratch, including Kawi and Jekoor.
+Arya Septian Anggara is an AI/ML engineer from Indonesia building small language models from scratch, including Kawi and Jekoor.
 
 ## 🧭 About
 
 - I work on LLM data infrastructure: corpus pipelines, manifests, tokenizers, and training/plan tooling.
-- Current focus: **Jekoor** (open-source corpus/tokenizer/training logic for Indonesian AI; the 50M model is logic-only, no weights/checkpoints) and **Kawi** (bilingual ID/EN 100M LLM project; experimental releases).
+- Current focus: **Jekoor 80M logic** (public logic/model repo, no weights/checkpoints; full 2B pretraining not run) and **Kawi-100M** (bilingual ID/EN 100M LLM project; experimental releases).
+- Experiment cluster: jekoor-pipeline, jekoor-corpus, jekoor-tokens, and jekoor-50m are interconnected pipeline and Kaggle trial experiments. They are not related to Jekoor 80M, not a predecessor, and not a smaller version of Jekoor 80M. Public, in progress, not a final release.
 - Also: **Agent Playbook** (skill/workflow library) and a bilingual **Portfolio** site.
 
 ## 🧰 Stack
@@ -56,4 +56,7 @@ small language models from scratch, including Kawi and Jekoor.
 
 - Blog: https://aryaseptian.my.id
 - GitHub: [@aryasep-a](https://github.com/aryasep-a)
+- Hugging Face: [@aryasptn-a](https://huggingface.co/aryasptn-a)
+- GitHub org: [Jekoor](https://github.com/Jekoor)
+- Hugging Face org: [Jekoor](https://huggingface.co/Jekoor) · [KawiLM](https://huggingface.co/KawiLM)
 - X: [@aryaanggara0](https://x.com/aryaanggara0)
