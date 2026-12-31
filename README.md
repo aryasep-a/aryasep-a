@@ -5,7 +5,8 @@
 # Arya Septian Anggara
 
 **AI/ML builder · Indonesia**  
-I build LLMs from the ground up — corpus/data pipelines, tokenizers, training tooling, and agent workflows — with a bias for reproducible, verifiable work.
+Arya Septian Anggara is an AI/ML engineer from Indonesia building
+small language models from scratch, including Kawi and Jekoor.
 
 ## 🧭 About
 
