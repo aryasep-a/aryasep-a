@@ -10,7 +10,7 @@ Arya Septian Anggara is an AI/ML engineer from Indonesia building small language
 
 - I work on LLM data infrastructure: corpus pipelines, manifests, tokenizers, and training/plan tooling.
 - Current focus: **Jekoor 80M logic** (public logic/model repo, no weights/checkpoints; full 2B pretraining not run) and **Kawi-100M** (bilingual ID/EN 100M LLM project; experimental releases).
-- Experiment cluster: jekoor-pipeline, jekoor-corpus, jekoor-tokens, and jekoor-50m are interconnected pipeline and Kaggle trial experiments. They are not related to Jekoor 80M, not a predecessor, and not a smaller version of Jekoor 80M. Public, in progress, not a final release.
+- Experiment cluster: jekoor-corpus, jekoor-tokens, and jekoor-50m are interconnected pipeline and Kaggle trial experiments; the jekoor-pipeline code repository was deleted. They are not related to Jekoor 80M, not a predecessor, and not a smaller version of Jekoor 80M. Public, in progress, not a final release.
 - Also: **Agent Playbook** (skill/workflow library) and a bilingual **Portfolio** site.
 
 ## 🧰 Stack
@@ -46,7 +46,6 @@ Arya Septian Anggara is an AI/ML engineer from Indonesia building small language
 
 | Project | What it is |
 |---|---|
-| [Jekoor / jekoor-pipeline](https://github.com/Jekoor/jekoor-pipeline) | Resumable corpus, BPE tokenizer, and tokenization pipeline for LLMs on Kaggle CPU & Hugging Face. |
 | [Jekoor / jekoor-50m](https://github.com/Jekoor/jekoor-50m) | Logic/config/data/plan/training tooling for a 50M Qwen3 model; no weights/checkpoints; 5B training not run. |
 | [Kawi 100M](https://github.com/aryasep-a/Kawi-100M) | Bilingual ID/EN 100M LLM project with experimental base/instruct releases. |
 | [Agent Playbook](https://github.com/aryasep-a/agent-playbook) | Modular skill/workflow library for Hermes Agent. |
