@@ -9,6 +9,7 @@ Arya Septian Anggara is an AI/ML engineer from Indonesia building small language
 ## 🧭 About
 
 - I work on LLM data infrastructure: corpus pipelines, manifests, tokenizers, and training/plan tooling.
+- **Jekoor** and **KawiLM** are the project organizations for Jekoor 80M and Kawi-100M; both are mine/for these projects.
 - Current focus: **Jekoor 80M logic** (public logic/model repo, no weights/checkpoints; full 2B pretraining not run) and **Kawi-100M** (bilingual ID/EN 100M LLM project; experimental releases).
 - Experiment cluster: jekoor-corpus, jekoor-tokens, and jekoor-50m are interconnected pipeline and Kaggle trial experiments; the jekoor-pipeline code repository was deleted. They are not related to Jekoor 80M, not a predecessor, and not a smaller version of Jekoor 80M. Public, in progress, not a final release.
 - Also: **Agent Playbook** (skill/workflow library) and a bilingual **Portfolio** site.
